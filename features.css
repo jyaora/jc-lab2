@@ -1,0 +1,161 @@
+body {
+    background-image: url("images/bg.jpg");
+     font-family: 'Love Ya Like A Sister'
+}
+
+/*== MAIN CONTAINER ==*/
+#container {
+    width: 960px;
+    margin: 0 auto;
+	border: 2px solid;
+	border-color: #1F1A19;
+    background-color: #e6ddcc;
+	
+    display: grid;
+    padding: 20px;
+    grid-template-columns: 45% 55%;
+    grid-template-rows: auto auto auto auto auto;
+
+}
+
+/*== HEADER SECTION STYLING ==*/
+header {
+  grid-column: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+header img {
+    margin: 0 40px 20px 20px;
+    position: relative;
+    top: 40px;
+    display: inline;
+    width: 190px;
+    padding-bottom: 15px;
+}
+
+header h1{
+    font-family: 'Frijole';
+    padding-bottom: 15px;
+    font-size: 25px;
+}
+
+h2 {
+    font-family: 'Frijole';
+    font-size:35px
+}
+
+/*== BANNER SECTION STYLING ==*/
+#banner {
+    grid-column: span 2;
+    padding: 0px;
+    margin: -20px -20px 0 -20px;
+}
+
+#banner img {
+    width: 100%;
+    display: block;
+    border-color: #1F1A19;
+    border: 2px solid;
+}
+
+/*== NAVIGATION SECTION ==*/
+nav {
+    grid-column: span 2;
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+    padding-top: 70px;
+}
+
+.navi {
+	width: 150px;
+	height: 35px;
+	font-size: 16px;
+	text-align: left;
+    background-color: #ffecc2;
+}
+
+
+#features-container {
+    grid-column: span 2;
+    width: 100%;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 15px;
+}
+
+/* INTRODUCTION */
+.features-intro {
+    display: grid;
+    grid-template-columns: 60% 1fr;
+}
+
+.features-text {
+    background-color: #ff5b9a;
+    padding: 25px;
+    text-align: center;
+}
+
+.features-gif {
+    background-color: white;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.features-gif img {
+    width: 100%;
+}
+
+/* FUGGLER CATALOGUE */
+.fuggler-catalogue {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+.fuggler-card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.fuggler-card img {
+    width: 100%;
+    height: auto;
+}
+
+.fuggler-card h3 {
+    margin-bottom: 0;
+}
+
+/* PAGE NAVIGATION */
+.catalogue-pages {
+    text-align: center;
+    padding: 15px;
+}
+
+.catalogue-pages a {
+    color: #ff5ba0;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/*== FOOTER ==*/
+footer {
+    grid-column: span 2;
+    background-color: #ff5ba0;
+    padding: 10px;
+    width: auto;
+    margin: 30px -20px -20px -20px;
+    border-color: #1F1A19;
+    border-top: 2px solid;
+}

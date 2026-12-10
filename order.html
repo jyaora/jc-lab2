@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>FUGGLERS</title>
+		 <link href="order.css" rel="stylesheet" type="text/css" >
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=Frijole&family=Love+Ya+Like+A+Sister&display=swap');
+</style>
+	</head>
+	
+<!-- MAIN CONTAINING <div>-->
+	<div id="container">
+
+<!-- HEADER SECTION -->
+		<header>
+			<h1><img src="images/fugglerlogo.png" alt="Fuggler Logo">FUGGLERS</h1>
+
+	<nav>
+		<ul>
+		<a href="index.html"><input type="submit" value="► 	HOME" class="navi"></a> 
+		<a href="features.html"><input type="submit" value="►   FEATURES" class="navi"></a>
+		<a href="order.html"><input type="submit" value="►   ORDER" class="navi"></a>
+		</ul>
+		</nav>
+
+		</header>
+
+<!-- BANNER SECTION -->
+		<div id="banner">
+			<div>
+			<a href="index.html" target="_blank" rel="noopener noreferrer">
+				<img src="images/banner.png" alt="Poster for the Canadian Marketing Association Awards Gala"  target="Click to go to the CMA Awards website!" />
+			</a>
+			</div>
+		</div>
+
+
+
+<div id="order-container">
+
+    <h1>ADOPT A FUGGLER!</h1>
+    <h2>SO... WHO'S COMING HOME WITH YOU?</h2>
+
+    <form method="post" action="thanks.html">
+
+        <fieldset>
+            <legend><strong>YOUR DETAILS</strong></legend>
+
+            <p>
+                <label>
+                    YOUR NAME:
+                    <input type="text" name="yn">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    YOUR EMAIL:
+                    <input type="email" name="email">
+                </label>
+            </p>
+
+            <p>
+                <label>
+                    YOUR ADDRESS:
+                    <input type="text" name="address">
+                </label>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>TAKING IN A MONSTER?!</strong></legend>
+
+            <p>
+                <label>
+                    WHICH FUGGLER ARE YOU TAKING HOME?
+        <select name="fuggler">
+    <option value="">SELECT A FUGGLER</option>
+    <option value="fuggler1">Indecisive Monster</option>
+    <option value="fuggler2">Mr. Buttons</option>
+    <option value="fuggler3">Mr. Needles</option>
+    <option value="fuggler4">Snowgah Boogah</option>
+    <option value="fuggler5">Sasquooch</option>
+    <option value="fuggler6">Annoyed Alien Neon Green</option>
+                </select>
+                </label>
+        </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><strong>A FEW MORE QUESTIONS...</strong></legend>
+
+            <p>HAVE YOU OWNED A FUGGLER BEFORE?</p>
+
+            <label>
+                <input type="radio" name="previous" value="yes">
+                YES
+            </label>
+
+            <label>
+                <input type="radio" name="previous" value="no">
+                NO
+            </label>
+
+            <p>WHAT DO YOU PLAN ON DOING WITH YOUR FUGGLER?</p>
+
+            <label>
+                <input type="checkbox" name="plans" value="display">
+                DISPLAYING IT
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="plans" value="collecting">
+                COLLECTING MORE
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="plans" value="friend">
+                MAKING IT MY BEST FRIEND
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="plans" value="unsure">
+                I HAVE NO IDEA
+            </label>
+
+            <p>
+                <label for="comments">
+                    ANYTHING ELSE WE SHOULD KNOW?
+                </label>
+            </p>
+
+            <textarea rows="5" cols="40" name="comments" id="comments"></textarea>
+
+            <p>
+                <input type="submit" value="ADOPT YOUR FUGGLER!" class="submit">
+            </p>
+
+        </fieldset>
+
+    </form>
+
+</div>
+<!--FOOTER -->  
+	<footer>
+		<p>ADOPT AT YOUR OWN RISK.</p>
+	</footer>
+
+	</body>
+</html>

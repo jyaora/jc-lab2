@@ -1,0 +1,173 @@
+body {
+    background-image: url("images/bg.jpg");
+     font-family: 'Love Ya Like A Sister'
+}
+
+/*== MAIN CONTAINER ==*/
+#container {
+    width: 960px;
+    margin: 0 auto;
+	border: 2px solid;
+	border-color: #1F1A19;
+    background-color: #e6ddcc;
+	
+    display: grid;
+    padding: 20px;
+    grid-template-columns: 45% 55%;
+    grid-template-rows: auto auto auto auto auto;
+
+}
+
+/*== HEADER SECTION STYLING ==*/
+header {
+  grid-column: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+
+h3 {
+    font-family: 'Frijole';
+}
+
+
+
+header img {
+    margin: 0 40px 20px 20px;
+    position: relative;
+    top: 40px;
+    display: inline;
+    width: 190px;
+    padding-bottom: 15px;
+}
+
+header h1{
+    font-family: 'Frijole';
+    padding-bottom: 15px;
+    font-size: 25px;
+}
+
+/*== BANNER SECTION STYLING ==*/
+#banner {
+    grid-column: span 2;
+    padding: 0px;
+    margin: -20px -20px 0 -20px;
+}
+
+#banner img {
+    width: 100%;
+    display: block;
+    border-color: #1F1A19;
+    border: 2px solid;
+}
+
+/*== NAVIGATION SECTION ==*/
+nav {
+    grid-column: span 2;
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+    padding-top: 70px;
+}
+
+.navi {
+	width: 150px;
+	height: 35px;
+	font-size: 16px;
+	text-align: left;
+    background-color: #ffecc2;
+}
+
+/*== LEFT CONTAINER ==*/
+.leftside {
+    grid-column: 1;
+    padding: 10px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+.leftside p {
+     font-family: 'Love Ya Like A Sister';
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+/*== EMPTY SHOWCASE DIV ==*/
+.showcase {
+    display: none;
+
+}
+
+
+/*== RIGHT CONTAINER ==*/
+.rightside {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    padding: 10px;
+	background-color: white;
+	border-color: #1F1A19;
+	border: 2px solid;
+    margin-top: 15px;
+    margin-left: 5px;
+}
+
+/*== EMPTY SHOWCASE ==*/
+.showcase {
+    display: none;
+}
+
+/*== FUGGLER IMAGES ==*/
+.rightside a {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+.fugglers {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.fugglers img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.warning {
+    grid-column: span 2;
+    text-align: center;
+    padding: 15px;
+}
+
+.warning img {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+.warning p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+/*== FOOTER ==*/
+footer {
+    grid-column: span 2;
+    background-color: #ff5ba0;
+    padding: 10px;
+    width: auto;
+    margin: 30px -20px -20px -20px;
+    border-color: #1F1A19;
+    border-top: 2px solid;
+}
+
